@@ -172,7 +172,14 @@ Graduated in the **top 15%** of the class.
 [**View contribution activity on GitHub**](https://github.com/jyotirmay123#js-contribution-activity) · [**Explore repositories**](https://github.com/jyotirmay123?tab=repositories)
 
 <!-- PROFILE_STATS_START -->
-<!-- Repository-hosted statistics will be inserted by the refresh workflow. -->
+
+<img alt="GitHub contribution activity" width="98%" src="./profile/activity.svg" />
+
+<img alt="Public repository languages" width="49%" src="./profile/languages.svg" />
+<img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />
+
+<sub>Refreshed daily. Language distribution covers public non-fork repositories; contributions reflect data visible to the workflow.</sub>
+
 <!-- PROFILE_STATS_END -->
 
 </div>
