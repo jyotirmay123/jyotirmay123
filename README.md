@@ -165,15 +165,13 @@ Graduated in the **top 15%** of the class.
 
 **English** C1 · **German** B1 · **Hindi** C1 · **Odia** C2 · **Bengali** B2
 
-## 📊 GitHub activity
+## 📊 GitHub statistics
 
 <div align="center">
 
-[**View contribution activity on GitHub**](https://github.com/jyotirmay123#js-contribution-activity) · [**Explore repositories**](https://github.com/jyotirmay123?tab=repositories)
+[**Explore repositories**](https://github.com/jyotirmay123?tab=repositories)
 
 <!-- PROFILE_STATS_START -->
-
-<img alt="GitHub contribution activity" width="98%" src="./profile/activity.svg" />
 
 <img alt="Repository languages — last 365 days" width="49%" src="./profile/languages.svg" />
 <img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />
