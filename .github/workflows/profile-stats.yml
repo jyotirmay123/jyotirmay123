@@ -67,15 +67,8 @@ jobs:
               y=54+i*27
               language+=label(20,y,name)+label(310,y,f'{count/total:.1%}','#77d9e8')+f'<rect x="20" y="{y+5}" width="{max(1,275*count/total):.1f}" height="4" rx="2" fill="#19b7c6"/>'
           if not top: language=label(20,65,'No active repository languages')
-          graph=''
-          for x,week in enumerate(cal['weeks']):
-              for day in week['contributionDays']:
-                  n=day['contributionCount']; y=(datetime.date.fromisoformat(day['date']).weekday()+1)%7
-                  color=['#202b42','#155364','#16798c','#19b7c6','#77d9e8'][0 if n==0 else 1 if n<3 else 2 if n<6 else 3 if n<10 else 4]
-                  graph+=f'<rect x="{20+x*14}" y="{48+y*14}" width="11" height="11" rx="2" fill="{color}"><title>{day["date"]}: {n} contributions</title></rect>'
-          graph+=label(20,166,f'{cal["totalContributions"]} contributions · last 365 days')
           out=pathlib.Path('profile'); out.mkdir(exist_ok=True)
-          for name,data in [('stats',svg('GitHub statistics',stats,390,220)),('languages',svg('Languages · active last 365 days',language,390,220)),('activity',svg('GitHub contribution activity',graph,800,185))]:
+          for name,data in [('stats',svg('GitHub statistics',stats,390,220)),('languages',svg('Languages · active last 365 days',language,390,220))]:
               (out/(name+'.svg')).write_text(data,encoding='utf-8')
           PY
       - name: Embed generated cards in profile
@@ -86,7 +79,7 @@ jobs:
           s=p.read_text()
           a='<!-- PROFILE_STATS_START -->'
           b='<!-- PROFILE_STATS_END -->'
-          cards='\n\n<img alt="GitHub contribution activity" width="98%" src="./profile/activity.svg" />\n\n<img alt="Repository languages — last 365 days" width="49%" src="./profile/languages.svg" />\n<img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />\n\n<sub>Refreshed daily. Language percentages measure current code bytes in accessible repositories pushed in the last 365 days, not lines authored in that period. Private coverage requires PROFILE_STATS_TOKEN; only aggregate statistics are published.</sub>\n\n'
+          cards='\n\n<img alt="Repository languages — last 365 days" width="49%" src="./profile/languages.svg" />\n<img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />\n\n<sub>Refreshed daily. Language percentages measure current code bytes in accessible repositories pushed in the last 365 days, not lines authored in that period. Private coverage requires PROFILE_STATS_TOKEN; only aggregate statistics are published.</sub>\n\n'
           if a in s and b in s:
               p.write_text(s.split(a,1)[0]+a+cards+b+s.split(b,1)[1])
           PY
@@ -94,6 +87,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg README.md
+          git add profile/stats.svg profile/languages.svg README.md
           git diff --cached --quiet || git commit -m "Refresh profile statistics"
           git push
