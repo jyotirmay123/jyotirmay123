@@ -169,12 +169,11 @@ Graduated in the **top 15%** of the class.
 
 <div align="center">
 
-<img alt="GitHub contribution activity graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jyotirmay123&bg_color=0b1023&color=77d9e8&line=19b7c6&point=ffffff&area=true&area_color=126c81&hide_border=true" />
+[**View contribution activity on GitHub**](https://github.com/jyotirmay123#js-contribution-activity) · [**Explore repositories**](https://github.com/jyotirmay123?tab=repositories)
 
-<img alt="Most used public repository languages" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jyotirmay123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-<img alt="GitHub statistics" width="49%" src="https://github-readme-stats.vercel.app/api?username=jyotirmay123&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<sub>GitHub language statistics reflect repository content, not professional proficiency. Third-party stats cards may occasionally be unavailable.</sub>
+<!-- PROFILE_STATS_START -->
+<!-- Repository-hosted statistics will be inserted by the refresh workflow. -->
+<!-- PROFILE_STATS_END -->
 
 </div>
 
