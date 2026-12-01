@@ -68,10 +68,22 @@ jobs:
           for name,data in [('stats',svg('GitHub statistics',stats,390,220)),('languages',svg('Public repository languages',language,390,220)),('activity',svg('GitHub contribution activity',graph,800,185))]:
               (out/(name+'.svg')).write_text(data,encoding='utf-8')
           PY
+      - name: Embed generated cards in profile
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('README.md')
+          s=p.read_text()
+          a='<!-- PROFILE_STATS_START -->'
+          b='<!-- PROFILE_STATS_END -->'
+          cards='\n\n<img alt="GitHub contribution activity" width="98%" src="./profile/activity.svg" />\n\n<img alt="Public repository languages" width="49%" src="./profile/languages.svg" />\n<img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />\n\n<sub>Refreshed daily. Language distribution covers public non-fork repositories; contributions reflect data visible to the workflow.</sub>\n\n'
+          if a in s and b in s:
+              p.write_text(s.split(a,1)[0]+a+cards+b+s.split(b,1)[1])
+          PY
       - name: Commit refreshed cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg README.md
           git diff --cached --quiet || git commit -m "Refresh profile statistics"
           git push
