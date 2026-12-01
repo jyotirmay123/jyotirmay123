@@ -175,10 +175,10 @@ Graduated in the **top 15%** of the class.
 
 <img alt="GitHub contribution activity" width="98%" src="./profile/activity.svg" />
 
-<img alt="Public repository languages" width="49%" src="./profile/languages.svg" />
+<img alt="Repository languages — last 365 days" width="49%" src="./profile/languages.svg" />
 <img alt="GitHub statistics" width="49%" src="./profile/stats.svg" />
 
-<sub>Refreshed daily. Language distribution covers public non-fork repositories; contributions reflect data visible to the workflow.</sub>
+<sub>Refreshed daily. Language percentages measure current code bytes in accessible repositories pushed in the last 365 days, not lines authored in that period. Private coverage requires PROFILE_STATS_TOKEN; only aggregate statistics are published.</sub>
 
 <!-- PROFILE_STATS_END -->
 
