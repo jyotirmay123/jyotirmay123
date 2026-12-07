@@ -2,7 +2,7 @@
 
 # 👋 Jyotirmay Senapati
 
-**AI Engineering • Cloud Platforms • Applied Machine Learning**
+**AI Engineering • Agentic Systems • LLM Evaluation • AI Platforms**
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -22,25 +22,31 @@
 
 ## 👋 A little about me
 
-I'm a **Berlin-based software engineer** working at the intersection of **production AI, backend platforms, data engineering, and machine learning**. My work spans agentic financial APIs on Azure, Kubernetes-based microservice platforms, high-throughput transaction processing, and medical-image deep learning research.
+I'm a **Berlin-based senior software engineer** with end-to-end ownership of production AI and financial analytics systems. I specialize in **agentic workflows, LLM evaluation, inference optimization, and cloud-native deployment**, combining applied machine learning with distributed systems and data engineering.
 
-I enjoy turning difficult research and engineering problems into **reliable, observable, scalable systems** — with attention to latency, maintainability, and cost.
+My focus is building reliable AI applications that can be evaluated, monitored, optimized for latency and cost, and operated in production.
 
-- 🤖 **AI engineering:** Reworked three rule-based financial APIs into an agentic harness on **Azure AI Foundry**, using named-entity recognition, memory, and MCP.
-- ☁️ **Cloud architecture:** Migrated **22 microservices** from Azure Functions to Kubernetes with Helm.
-- ⚡ **Performance:** Improved service performance and reduced costs by **30%**.
-- 📊 **Data at scale:** Built data-obfuscation and ETL pipelines processing **400 million transactions in 8 hours**.
-- 🧠 **Research foundation:** Built medical-image segmentation models and pipelines for **23,000+ MRI scans** at LMU Munich.
+- 🤖 **Applied AI:** Selective LLM transaction classification, agent-assisted customer-data preparation, automated labeling and keyword discovery.
+- 🧪 **LLM evaluation:** Human-curated golden datasets, LLM-as-judge evaluation, scheduled regression checks and confidence-based human review.
+- ⚡ **Inference engineering:** Merchant fingerprints, prompt and Redis caching, parallel batching and model-aware concurrency.
+- ☁️ **Platform engineering:** Stateless distributed orchestration, Kubernetes/Helm delivery, high-throughput ETL and privacy-conscious financial data processing.
+- 🧠 **Research foundation:** M.Sc. Informatics at TUM; medical-image segmentation and uncertainty estimation research at LMU Munich.
 
 ## 📈 Selected engineering impact
 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="25%"><h2>400M</h2><strong>transactions</strong><br/>processed in 8 hours</td>
-<td align="center" width="25%"><h2>22</h2><strong>microservices</strong><br/>migrated to Kubernetes</td>
-<td align="center" width="25%"><h2>30%</h2><strong>cost reduction</strong><br/>alongside performance improvements</td>
-<td align="center" width="25%"><h2>23K+</h2><strong>MRI scans</strong><br/>prepared for deep-learning pipelines</td>
+<td align="center" width="25%"><h2>~20s → ~1s</h2><strong>LLM tagging latency</strong><br/>1,000 transactions in tests</td>
+<td align="center" width="25%"><h2>10K</h2><strong>evaluation examples</strong><br/>1K human-curated + 9K LLM-judged</td>
+<td align="center" width="25%"><h2>16 services</h2><strong>analytics workflow</strong><br/>within 2 seconds</td>
+<td align="center" width="25%"><h2>1–2M</h2><strong>transactions/week</strong><br/>orchestrated</td>
+</tr>
+<tr>
+<td align="center"><h2>500M+</h2><strong>transactions</strong><br/>ETL and historical data</td>
+<td align="center"><h2>~10s</h2><strong>deduplication</strong><br/>10K+ incoming vs. 500M+ stored</td>
+<td align="center"><h2>22</h2><strong>microservices</strong><br/>migrated to Kubernetes</td>
+<td align="center"><h2>23K+</h2><strong>MRI scans</strong><br/>deep-learning pipelines</td>
 </tr>
 </table>
 </div>
@@ -57,13 +63,13 @@ I enjoy turning difficult research and engineering problems into **reliable, obs
 
 **Agentic AI & LLM platforms**
 
-![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Azure AI Agent SDK](https://img.shields.io/badge/Azure_AI_Agent_SDK-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0067B8?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-1C3C3C?style=for-the-badge&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-4F46E5?style=for-the-badge&logoColor=white) ![LLM evaluation](https://img.shields.io/badge/LLM_evaluation-0F766E?style=for-the-badge&logoColor=white) ![Prompt caching](https://img.shields.io/badge/Prompt_caching-455A64?style=for-the-badge&logoColor=white)
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0067B8?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Foundry Agent Service](https://img.shields.io/badge/Foundry_Agent_Service-0078D4?style=for-the-badge&logoColor=white) ![LiteLLM](https://img.shields.io/badge/LiteLLM-635BFF?style=for-the-badge&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-1C3C3C?style=for-the-badge&logoColor=white) ![LLM evaluation](https://img.shields.io/badge/LLM_evaluation-0F766E?style=for-the-badge&logoColor=white) ![Tool calling](https://img.shields.io/badge/Tool_calling-4F46E5?style=for-the-badge&logoColor=white) ![Embeddings](https://img.shields.io/badge/Embeddings-455A64?style=for-the-badge&logoColor=white) ![OR--Tools CP--SAT](https://img.shields.io/badge/OR--Tools_CP--SAT-4285F4?style=for-the-badge&logoColor=white) ![NER](https://img.shields.io/badge/NER-6941C6?style=for-the-badge&logoColor=white)
 
 <br/>
 
 **Data, serving & MLOps**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logoColor=black) ![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white) ![SLM distillation](https://img.shields.io/badge/SLM_distillation-6941C6?style=for-the-badge&logoColor=white) ![Quantization](https://img.shields.io/badge/Quantization-6D28D9?style=for-the-badge&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logoColor=black) ![Apache Superset](https://img.shields.io/badge/Apache_Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
 <br/>
 
@@ -73,25 +79,49 @@ I enjoy turning difficult research and engineering problems into **reliable, obs
 
 </div>
 
-> **Production focus:** Agentic financial APIs · Azure AI Foundry / Agent SDK · MCP-integrated orchestration · Transaction tagging · Langfuse tracing and evaluation · LLM-to-SLM distillation · Data-aware quantization · Prompt and transaction-fingerprint caching · Kubernetes-based inference and service delivery.
+> **Production focus:** Azure AI Foundry Agent Service · LiteLLM · Tool calling · LLM evaluation and observability · Selective inference · Embeddings and human feedback · Constraint-based optimization · Cloud-native delivery.
 >
-> **Core engineering foundations:** Python · FastAPI · Pydantic · ClickHouse · Redis · PostgreSQL · Docker · Kubernetes / Helm · Celery · CI/CD. Agent and model tooling includes active development and evaluation work; the badges are not proficiency ratings.
+> **Core engineering foundations:** Python · FastAPI · Pydantic · ClickHouse · Redis · PostgreSQL/pgvector · AKS/Kubernetes · Helm · Celery · OpenTelemetry · CI/CD. Small-model/frontier-model routing is an active system-design topic, not a claimed deployed result.
 
 ## 💼 Professional journey
 
 ### 🚀 Senior Software Engineer — Platform, Data & AI
 **[Prestatech GmbH](https://prestatech.com/en/) · Berlin · Sep 2021 – Present**
 
-Building financial analytics and lending platforms backed by APIs, data pipelines, and cloud AI.
+I own the design, implementation, deployment and operational evolution of AI and financial analytics applications, from model integration to production infrastructure.
 
-- Transformed **three rule-based finance APIs** into an agentic solution on **Azure AI Foundry**, incorporating **NER, memory, and MCP**.
-- Migrated **22 microservices** from Azure Functions to **Kubernetes using Helm charts**.
-- Delivered **30% lower costs** alongside improved service performance.
-- Built **data-obfuscation and ETL pipelines** with Kubernetes, Redis, and Celery, processing **400M transactions in 8 hours**.
-- Owned end-to-end development of **six APIs** for a core data-science product.
-- Created an internal tool exposing **six data-science services** to speed up research and development.
+#### 🤖 AI Engineering — end-to-end project ownership
 
-`Python` `FastAPI` `Azure AI Foundry` `Kubernetes` `Helm` `Docker` `PostgreSQL` `Redis` `Celery` `Vue 3`
+**LLM-powered transaction tagging**
+
+- Built an Azure AI Foundry service on Kubernetes that selectively classifies bank transactions not confidently labeled by existing rules, preserving the original API contract and constraining outputs to the accepted label taxonomy.
+- Reduced latency for a 1,000-transaction request from approximately **20 seconds to 1 second in tests** using merchant fingerprint deduplication, Redis prediction caching, prompt caching and concurrent batches.
+- Implemented model-aware concurrency, retries and fallback to original tags for unsuccessful inference batches.
+- Instrumented LLM evaluation with **Langfuse**, using **10,000 examples** (1,000 human-curated golden examples and 9,000 LLM-judged examples), scheduled model evaluations and live confidence checks with alerts for human review.
+
+**Agentic tooling for data preparation and tagging**
+
+- Built an agent-assisted application for customer-data ETL, automated transaction labeling, keyword discovery and Bag-of-Words (BOW) rule generation, with human review before changes are committed.
+- Used Azure AI Foundry agents, tool calling, LiteLLM, embeddings and PostgreSQL/pgvector feedback to support iterative labeling and keyword refinement.
+- Accelerated BOW rule tuning using conflict-graph decomposition, exact subset dynamic programming and **OR-Tools CP-SAT**, with heuristic search for larger components and benchmark-based validation of candidate orderings.
+- Designed resumable jobs with checkpoints, Redis leases, bounded concurrency and versioned artifacts; deployed with FastAPI, Vue 3, Celery, Helm and AKS.
+
+**German financial document parsing — system design in progress**
+
+- Designing LLM-based extraction for German financial documents with deterministic cross-field reconciliation, regression tests, Langfuse monitoring, context memory and escalation to human review.
+- Design targets: **p95 under 60 seconds** for extraction and validation, with capacity planning for hundreds of documents per day. Planned techniques include parallel checks, caching, small-model inference with frontier-model fallback, authentication, rate limiting and malicious-input screening.
+- These are design targets, not production benchmarks.
+
+#### ⚙️ Software & Data Platform — end-to-end project ownership
+
+- **Stateless financial analytics orchestrator:** Built and solely own a Celery-based distributed workflow engine executing 16-service workflows within 2 seconds and processing 1–2 million transactions per week. Includes shadow testing, stop-at replay/debugging, and monitoring.
+- **Large-scale ETL and transaction deduplication:** Built pipelines for 500M+ financial transactions, including ClickHouse-based greatest-common-divisor (GCD) deduplication. Processes 10K+ incoming transactions against 500M+ stored records in approximately 10 seconds while preserving legitimate lookalike transactions.
+- **PII protection:** Built NER-based PII detection and pseudonymization using private-salt hashing for secure data processing and storage.
+- **Scoring Report Generator (SRG):** Owned a service generating time-limited HTML financial analytics reports, including configurable entity-similarity grouping and reporting controls.
+- Migrated **22 microservices** from Azure Functions to Kubernetes/Helm; delivered earlier performance and cost improvements of 30%.
+- Owned end-to-end development of six APIs for a core data-science product and created internal tooling exposing six data-science services to accelerate R&D.
+
+`Python` `FastAPI` `Pydantic` `Azure AI Foundry Agent Service` `LiteLLM` `Langfuse` `OR-Tools` `AKS/Kubernetes` `Helm` `Docker` `PostgreSQL/pgvector` `ClickHouse` `Redis` `Celery` `OpenTelemetry` `Vue 3`
 
 <details>
 <summary><strong>🔬 Earlier roles — research, data engineering & software development</strong></summary>
